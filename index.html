@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14532d">
+  <meta name="description" content="Order fresh tender coconut water from Ali Coconut Water. Single orders and wedding or function bulk orders via WhatsApp.">
+  <title>Ali Coconut Water | Fresh Coconut Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Ali Coconut Water home">
+      <span class="brand-mark">🥥</span>
+      <span>ALI <strong>COCONUT WATER</strong></span>
+    </a>
+    <a class="header-cta" href="#order">Order now <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> FRESH • NATURAL • REFRESHING</p>
+        <h1>Fresh coconut.<br><em>Happier moments.</em></h1>
+        <p class="hero-description">Your refreshing coconut order, made easy. Get coconuts for yourself, your family, or your next big celebration.</p>
+        <a class="primary-button" href="#order">Place an order <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span>✓</span> Easy ordering directly through WhatsApp</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Fresh green coconuts">
+        <div class="sun-disc"></div>
+        <div class="hero-emoji">🥥</div>
+        <div class="art-label"><span>100%</span><br>REFRESHMENT</div>
+        <div class="leaf leaf-one">❧</div>
+        <div class="leaf leaf-two">❧</div>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S GET YOU REFRESHED</p>
+        <h2>What would you like to order?</h2>
+        <p>Choose an order type and tell us a few details. We'll open WhatsApp with your order ready to send.</p>
+      </div>
+
+      <div class="order-layout">
+        <aside class="order-types" aria-label="Order type">
+          <button class="type-card active" type="button" data-order-type="single" aria-pressed="true">
+            <span class="type-icon">🥥</span>
+            <span class="type-title">Regular order</span>
+            <span class="type-copy">One coconut or a few for home, friends and family.</span>
+            <span class="type-arrow">→</span>
+          </button>
+          <button class="type-card" type="button" data-order-type="function" aria-pressed="false">
+            <span class="type-icon">🎉</span>
+            <span class="type-title">Wedding & functions</span>
+            <span class="type-copy">Bulk orders for weddings, parties and ceremonies.</span>
+            <span class="type-arrow">→</span>
+          </button>
+        </aside>
+
+        <form class="order-form" id="orderForm">
+          <input type="hidden" id="orderType" value="single">
+          <div class="form-heading">
+            <div>
+              <p class="eyebrow">ORDER DETAILS</p>
+              <h3 id="formTitle">Regular coconut order</h3>
+            </div>
+            <span class="step-pill">01 / ORDER</span>
+          </div>
+
+          <div class="field-grid">
+            <label class="field full">
+              <span>Your name <b>*</b></span>
+              <input id="customerName" name="customerName" type="text" placeholder="Enter your name" autocomplete="name" required maxlength="80">
+            </label>
+
+            <label class="field">
+              <span>Quantity <b>*</b></span>
+              <input id="quantity" name="quantity" type="number" min="1" max="10000" value="1" required>
+              <small id="quantityHelp">Number of coconuts</small>
+            </label>
+
+            <label class="field" id="occasionField" hidden>
+              <span>Function type <b>*</b></span>
+              <select id="occasion" name="occasion">
+                <option value="">Choose an occasion</option>
+                <option>Wedding</option>
+                <option>Birthday party</option>
+                <option>Religious ceremony</option>
+                <option>Corporate event</option>
+                <option>Family function</option>
+                <option>Other function</option>
+              </select>
+            </label>
+
+            <label class="field" id="dateField" hidden>
+              <span>Event date <b>*</b></span>
+              <input id="eventDate" name="eventDate" type="date">
+            </label>
+
+            <label class="field full">
+              <span>Delivery location <b>*</b></span>
+              <input id="address" name="address" type="text" placeholder="Area, street or full delivery address" autocomplete="street-address" required maxlength="180">
+            </label>
+
+            <label class="field full">
+              <span>Additional instructions <small>(optional)</small></span>
+              <textarea id="notes" name="notes" rows="3" placeholder="Delivery timing, serving requirements or anything else... " maxlength="500"></textarea>
+            </label>
+          </div>
+
+          <div class="form-error" id="formError" role="alert" aria-live="polite"></div>
+          <button class="whatsapp-button" type="submit">
+            <span class="wa-icon" aria-hidden="true">◉</span>
+            Continue to WhatsApp
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="privacy-note">Your order details are shared with Ali Coconut Water only when you send the WhatsApp message.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="how-section">
+      <p class="eyebrow">SIMPLE AS THAT</p>
+      <h2>Order in three easy steps</h2>
+      <div class="steps">
+        <article><span>01</span><div class="step-emoji">📝</div><h3>Choose your order</h3><p>Select regular or function order and fill in the details.</p></article>
+        <article><span>02</span><div class="step-emoji">💬</div><h3>Open WhatsApp</h3><p>Your order message is prepared automatically.</p></article>
+        <article><span>03</span><div class="step-emoji">🤝</div><h3>Confirm with us</h3><p>Send the message and we'll discuss availability and pricing.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">🥥</span><span>ALI <strong>COCONUT WATER</strong></span></a>
+    <p>Freshness for every day and every celebration.</p>
+    <span class="copyright">© <span id="year"></span> Ali Coconut Water</span>
+  </footer>
+
+  <a class="floating-whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with Ali Coconut Water on WhatsApp">
+    <span aria-hidden="true">◉</span><span>Chat on WhatsApp</span>
+  </a>
+</body>
+</html>
